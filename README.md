@@ -4,9 +4,14 @@
 
 # ReinoUp | Watch. Play. Learn. Grow in faith.
 
-[![Watch the official ReinoUp trailer in Brazilian Portuguese](assets/trailer.jpg)](https://reinoup.com/trailer)
+<p align="center">
+  <a href="https://reinoup.com/trailer"><img alt="Trailer · Watch" src="https://img.shields.io/badge/Trailer-Watch-A44A0D?style=flat-square&amp;labelColor=182C3A"></a>
+  <a href="https://reinoup.com/app/jornada"><img alt="Creation · Play free" src="https://img.shields.io/badge/Creation-Play%20free-09634C?style=flat-square&amp;labelColor=182C3A"></a>
+  <a href="https://reinoup.en.uptodown.com/android"><img alt="Android · Uptodown" src="https://img.shields.io/badge/Android-Uptodown-175EA3?style=flat-square&amp;labelColor=182C3A&amp;logo=android&amp;logoColor=white"></a>
+  <a href="https://reinoup.com/"><img alt="Web · PWA" src="https://img.shields.io/badge/Web-PWA-554197?style=flat-square&amp;labelColor=182C3A&amp;logo=pwa&amp;logoColor=white"></a>
+</p>
 
-**[Watch the trailer](https://reinoup.com/trailer) · [Try The Creation for free](https://reinoup.com/app/jornada) · [Get ReinoUp for Android](https://reinoup.en.uptodown.com/android)**
+[![Watch the official ReinoUp trailer in Brazilian Portuguese](assets/trailer.jpg)](https://reinoup.com/trailer)
 
 ReinoUp brings Bible stories to families through narrated films, short lessons and games. The app and its voices are in **Brazilian Portuguese**. Start with *A Criação* (The Creation) for free. A family subscription unlocks the remaining stories.
 
@@ -41,7 +46,27 @@ One small design decision came from watching how people play word search. Some w
 [Read the product change log in Portuguese](docs/evolucao.md)
 </details>
 
+<p align="center">
+  <a href="https://www.rust-lang.org/"><img alt="Rust · API" src="https://img.shields.io/badge/Rust-API-9D4127?style=flat-square&amp;labelColor=182C3A&amp;logo=rust&amp;logoColor=white"></a>
+  <a href="https://workers.cloudflare.com/"><img alt="Cloudflare · Workers" src="https://img.shields.io/badge/Cloudflare-Workers-AC4909?style=flat-square&amp;labelColor=182C3A&amp;logo=cloudflare&amp;logoColor=white"></a>
+  <a href="https://react.dev/"><img alt="TypeScript · React" src="https://img.shields.io/badge/TypeScript-React-195D9A?style=flat-square&amp;labelColor=182C3A&amp;logo=typescript&amp;logoColor=white"></a>
+  <a href="https://pixijs.com/"><img alt="PixiJS · WebGL" src="https://img.shields.io/badge/PixiJS-WebGL-A11D63?style=flat-square&amp;labelColor=182C3A"></a>
+  <a href="https://supabase.com/"><img alt="Supabase · Data" src="https://img.shields.io/badge/Supabase-Data-087457?style=flat-square&amp;labelColor=182C3A&amp;logo=supabase&amp;logoColor=white"></a>
+</p>
+
+<p align="center">
+  <a href="https://elevenlabs.io/"><img alt="ElevenLabs · Voices" src="https://img.shields.io/badge/ElevenLabs-Voices-464367?style=flat-square&amp;labelColor=182C3A"></a>
+  <a href="https://firefly.adobe.com/"><img alt="Adobe · Firefly" src="https://img.shields.io/badge/Adobe-Firefly-AC2535?style=flat-square&amp;labelColor=182C3A"></a>
+  <a href="https://openai.com/codex/"><img alt="OpenAI · Codex" src="https://img.shields.io/badge/OpenAI-Codex-125D56?style=flat-square&amp;labelColor=182C3A"></a>
+  <a href="https://claude.com/product/claude-code"><img alt="Claude · Code" src="https://img.shields.io/badge/Claude-Code-A34727?style=flat-square&amp;labelColor=182C3A"></a>
+</p>
+
 **Engineering.** React and TypeScript power the interface. Capacitor packages the Android app. A Rust API runs on Cloudflare Workers, with Supabase for accounts and data. Cloudflare Stream, Images and R2 deliver media. We produce voices with ElevenLabs and use Bun, Vite, Claude Code and OpenAI Codex in development.
+
+<p align="center">
+  <a href="https://github.com/agronetlabs"><img alt="AgroNet · Labs" src="https://img.shields.io/badge/AgroNet-Labs-14604D?style=flat-square&amp;labelColor=182C3A&amp;logo=github&amp;logoColor=white"></a>
+  <a href="https://github.com/agronetlabs/reinoup.com"><img alt="Source · Private" src="https://img.shields.io/badge/Source-Private-49566B?style=flat-square&amp;labelColor=182C3A&amp;logo=github&amp;logoColor=white"></a>
+</p>
 
 **Built by Leandro Lemos and Ramon Ferreira at [AgroNet Labs](https://github.com/agronetlabs).** [Share feedback](https://github.com/agronetlabs/reinoup.com/issues/new/choose) or read the [participation guide](CONTRIBUTING.md). Reports are public. Please leave out children’s details, account information and identifiable screenshots.
 
